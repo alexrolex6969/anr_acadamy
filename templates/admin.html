@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header><h1>Admin Panel - Student Enrollments</h1></header>
+<header>
+<h1>Admin Dashboard - Student Enrollments</h1>
+<a href="/logout"><button class="btn">Logout</button></a>
+</header>
+<table>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Course</th>
+</tr>
+
+{% for student in students %}
+<tr>
+<td>{{ student[0] }}</td>
+<td>{{ student[1] }}</td>
+<td>{{ student[2] }}</td>
+<td>{{ student[3] }}</td>
+<td>{{ student[4] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

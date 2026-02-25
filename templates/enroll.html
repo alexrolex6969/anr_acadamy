@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Enroll</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header><h1>Enroll Now</h1></header>
+
+<form action="/submit" method="POST">
+<input type="text" name="name" placeholder="Full Name" required>
+<input type="email" name="email" placeholder="Email" required>
+<input type="text" name="phone" placeholder="Phone Number" required>
+
+<select name="course">
+<option>Full Stack Python</option>
+<option>Full Stack Java</option>
+<option>Data Analytics</option>
+<option>Data Science</option>
+</select>
+
+<button class="btn">Submit</button>
+</form>
+
+</body>
+</html>
